@@ -65,22 +65,22 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:index 2 ;
         lv2:symbol "cutoff" ;
         lv2:name "Cutoff" ;
-        lv2:designation param:cutoffFrequency ;
         lv2:default 1.000000 ;
         lv2:minimum 0.0 ;
         lv2:maximum 1.0 ;
-        pg:group dexed_lv2:GENERAL ;
+        pg:group dexed_lv2:FILTER ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
         lv2:index 3 ;
         lv2:symbol "resonance" ;
         lv2:name "Resonance" ;
-        lv2:designation param:resonance ;
         lv2:default 0.000000 ;
         lv2:minimum 0.0 ;
         lv2:maximum 1.0 ;
-        pg:group dexed_lv2:GENERAL ;
+        pg:group dexed_lv2:FILTER ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -90,7 +90,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:default 1.000000 ;
         lv2:minimum 0.0 ;
         lv2:maximum 2.0 ;
-        pg:group dexed_lv2:GENERAL ;
+        pg:group dexed_lv2:MAIN ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -114,7 +115,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "OPL" ;
             rdfs:comment "OPL" ;
         ];
-        pg:group dexed_lv2:GENERAL ;
+        pg:group dexed_lv2:FILTER ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -125,7 +127,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 1 ;
         lv2:maximum 32 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:GENERAL ;
+        pg:group dexed_lv2:FILTER ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -136,7 +139,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 1 ;
         lv2:portProperty lv2:toggled, lv2:integer ;
-        pg:group dexed_lv2:GENERAL ;
+        pg:group dexed_lv2:MAIN ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -147,7 +151,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 12 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:CONTROL ;
+        pg:group dexed_lv2:CTRL_WHEEL ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -158,7 +163,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 12 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:CONTROL ;
+        pg:group dexed_lv2:CTRL_WHEEL ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -169,7 +175,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:CONTROL ;
+        pg:group dexed_lv2:CTRL_WHEEL ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -213,7 +220,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "EG+Pitch+Amp" ;
             rdfs:comment "EG+Pitch+Amp" ;
        ];
-        pg:group dexed_lv2:CONTROL ;
+        pg:group dexed_lv2:CTRL_WHEEL ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -224,7 +232,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:CONTROL ;
+        pg:group dexed_lv2:CTRL_FOOT ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -268,7 +277,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "EG+Pitch+Amp" ;
             rdfs:comment "EG+Pitch+Amp" ;
         ];
-        pg:group dexed_lv2:CONTROL ;
+        pg:group dexed_lv2:CTRL_FOOT ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -279,7 +289,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:CONTROL ;
+        pg:group dexed_lv2:CTRL_FOOT ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -323,7 +334,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "EG+Pitch+Amp" ;
             rdfs:comment "EG+Pitch+Amp" ;
         ];
-        pg:group dexed_lv2:CONTROL ;
+        pg:group dexed_lv2:CTRL_FOOT ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -334,7 +346,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:CONTROL ;
+        pg:group dexed_lv2:CTRL_AFTERTOUCH ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -378,7 +391,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "EG+Pitch+Amp" ;
             rdfs:comment "EG+Pitch+Amp" ;
         ];
-        pg:group dexed_lv2:CONTROL ;
+        pg:group dexed_lv2:CTRL_AFTERTOUCH ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -388,7 +402,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:default 0.0 ;
         lv2:minimum -1.0 ;
         lv2:maximum 1.0 ;
-        pg:group dexed_lv2:GENERAL ;
+        pg:group dexed_lv2:MAIN ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -399,7 +414,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 1 ;
         lv2:maximum 32 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:GENERAL ;
+        pg:group dexed_lv2:ALGORITHM ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -410,7 +426,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:GENERAL ;
+        pg:group dexed_lv2:ALGORITHM ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -421,7 +438,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 1 ;
         lv2:portProperty lv2:toggled, lv2:integer ;
-        pg:group dexed_lv2:GENERAL ;
+        pg:group dexed_lv2:ALGORITHM ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -433,6 +451,7 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
         pg:group dexed_lv2:LFO ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -444,6 +463,7 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
         pg:group dexed_lv2:LFO ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -455,6 +475,7 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
         pg:group dexed_lv2:LFO ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -466,6 +487,7 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
         pg:group dexed_lv2:LFO ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -476,7 +498,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 1 ;
         lv2:portProperty lv2:toggled, lv2:integer ;
-        pg:group dexed_lv2:LFO ;
+        pg:group dexed_lv2:LFO_WAVE ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -512,7 +535,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "Sample & Hold" ;
             rdfs:comment "Sample & Hold" ;
         ];
-        pg:group dexed_lv2:LFO ;
+        pg:group dexed_lv2:LFO_WAVE ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -523,7 +547,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 48 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:GENERAL ;
+        pg:group dexed_lv2:MAIN ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -534,7 +559,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:CONTROL ;
+        pg:group dexed_lv2:LFO_WAVE ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -546,6 +572,7 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
         pg:group dexed_lv2:PITCH_EG_RATE ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -557,6 +584,7 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
         pg:group dexed_lv2:PITCH_EG_RATE ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -568,6 +596,7 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
         pg:group dexed_lv2:PITCH_EG_RATE ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -579,6 +608,7 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
         pg:group dexed_lv2:PITCH_EG_RATE ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -590,6 +620,7 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
         pg:group dexed_lv2:PITCH_EG_LEVEL ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -601,6 +632,7 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
         pg:group dexed_lv2:PITCH_EG_LEVEL ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -612,6 +644,7 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
         pg:group dexed_lv2:PITCH_EG_LEVEL ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -623,6 +656,7 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
         pg:group dexed_lv2:PITCH_EG_LEVEL ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -633,7 +667,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_03 ;
+        pg:group dexed_lv2:OP1_EG_RATE ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -644,7 +679,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_03 ;
+        pg:group dexed_lv2:OP1_EG_RATE ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -655,7 +691,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_03 ;
+        pg:group dexed_lv2:OP1_EG_RATE ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -666,7 +703,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_03 ;
+        pg:group dexed_lv2:OP1_EG_RATE ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -677,7 +715,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_02 ;
+        pg:group dexed_lv2:OP1_EG_LEVEL ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -688,7 +727,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_02 ;
+        pg:group dexed_lv2:OP1_EG_LEVEL ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -699,7 +739,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_02 ;
+        pg:group dexed_lv2:OP1_EG_LEVEL ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -710,7 +751,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_02 ;
+        pg:group dexed_lv2:OP1_EG_LEVEL ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -721,7 +763,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_04 ;
+        pg:group dexed_lv2:OP1_LEVEL ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -741,7 +784,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "Fixed" ;
             rdfs:comment "Fixed" ;
         ];
-        pg:group dexed_lv2:OP1_01 ;
+        pg:group dexed_lv2:OP1_PITCH ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -752,7 +796,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 31 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_01 ;
+        pg:group dexed_lv2:OP1_PITCH ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -763,7 +808,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_01 ;
+        pg:group dexed_lv2:OP1_PITCH ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -774,7 +820,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum -7 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_01 ;
+        pg:group dexed_lv2:OP1_PITCH ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -785,7 +832,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_05 ;
+        pg:group dexed_lv2:OP1_SCALING ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -796,7 +844,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_05 ;
+        pg:group dexed_lv2:OP1_SCALING ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -807,7 +856,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_05 ;
+        pg:group dexed_lv2:OP1_SCALING ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -835,7 +885,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "+LIN" ;
             rdfs:comment "+LIN" ;
         ];
-        pg:group dexed_lv2:OP1_05 ;
+        pg:group dexed_lv2:OP1_CURVES ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -863,7 +914,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "+LIN" ;
             rdfs:comment "+LIN" ;
         ];
-        pg:group dexed_lv2:OP1_05 ;
+        pg:group dexed_lv2:OP1_CURVES ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -874,7 +926,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_05 ;
+        pg:group dexed_lv2:OP1_CURVES ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -885,7 +938,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 3 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_04 ;
+        pg:group dexed_lv2:OP1_LEVEL ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -896,7 +950,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP1_04 ;
+        pg:group dexed_lv2:OP1_LEVEL ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -907,7 +962,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_03 ;
+        pg:group dexed_lv2:OP2_EG_RATE ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -918,7 +974,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_03 ;
+        pg:group dexed_lv2:OP2_EG_RATE ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -929,7 +986,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_03 ;
+        pg:group dexed_lv2:OP2_EG_RATE ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -940,7 +998,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_03 ;
+        pg:group dexed_lv2:OP2_EG_RATE ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -951,7 +1010,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_02 ;
+        pg:group dexed_lv2:OP2_EG_LEVEL ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -962,7 +1022,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_02 ;
+        pg:group dexed_lv2:OP2_EG_LEVEL ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -973,7 +1034,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_02 ;
+        pg:group dexed_lv2:OP2_EG_LEVEL ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -984,7 +1046,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_02 ;
+        pg:group dexed_lv2:OP2_EG_LEVEL ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -995,7 +1058,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_04 ;
+        pg:group dexed_lv2:OP2_LEVEL ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1015,7 +1079,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "Fixed" ;
             rdfs:comment "Fixed" ;
         ];
-        pg:group dexed_lv2:OP2_01 ;
+        pg:group dexed_lv2:OP2_PITCH ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1026,7 +1091,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 31 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_01 ;
+        pg:group dexed_lv2:OP2_PITCH ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1037,7 +1103,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 100 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_01 ;
+        pg:group dexed_lv2:OP2_PITCH ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1048,7 +1115,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum -7 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_01 ;
+        pg:group dexed_lv2:OP2_PITCH ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1059,7 +1127,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 100 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_05 ;
+        pg:group dexed_lv2:OP2_SCALING ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1070,7 +1139,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 100 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_05 ;
+        pg:group dexed_lv2:OP2_SCALING ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1081,7 +1151,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 100 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_05 ;
+        pg:group dexed_lv2:OP2_SCALING ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1109,7 +1180,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "+LIN" ;
             rdfs:comment "+LIN" ;
         ];
-        pg:group dexed_lv2:OP2_05 ;
+        pg:group dexed_lv2:OP2_CURVES ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1137,7 +1209,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "+LIN" ;
             rdfs:comment "+LIN" ;
         ];
-        pg:group dexed_lv2:OP2_05 ;
+        pg:group dexed_lv2:OP2_CURVES ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1148,7 +1221,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_05 ;
+        pg:group dexed_lv2:OP2_CURVES ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1159,7 +1233,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 3 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_04 ;
+        pg:group dexed_lv2:OP2_LEVEL ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1170,7 +1245,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP2_04 ;
+        pg:group dexed_lv2:OP2_LEVEL ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1181,7 +1257,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_03 ;
+        pg:group dexed_lv2:OP3_EG_RATE ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1192,7 +1269,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_03 ;
+        pg:group dexed_lv2:OP3_EG_RATE ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1203,7 +1281,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_03 ;
+        pg:group dexed_lv2:OP3_EG_RATE ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1214,7 +1293,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_03 ;
+        pg:group dexed_lv2:OP3_EG_RATE ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1225,7 +1305,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_02 ;
+        pg:group dexed_lv2:OP3_EG_LEVEL ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1236,7 +1317,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_02 ;
+        pg:group dexed_lv2:OP3_EG_LEVEL ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1247,7 +1329,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_02 ;
+        pg:group dexed_lv2:OP3_EG_LEVEL ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1258,7 +1341,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_02 ;
+        pg:group dexed_lv2:OP3_EG_LEVEL ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1269,7 +1353,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_04 ;
+        pg:group dexed_lv2:OP3_LEVEL ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1289,7 +1374,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "Fixed" ;
             rdfs:comment "Fixed" ;
         ];
-        pg:group dexed_lv2:OP3_01 ;
+        pg:group dexed_lv2:OP3_PITCH ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1300,7 +1386,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 31 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_01 ;
+        pg:group dexed_lv2:OP3_PITCH ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1311,7 +1398,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_01 ;
+        pg:group dexed_lv2:OP3_PITCH ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1322,7 +1410,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum -7 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_01 ;
+        pg:group dexed_lv2:OP3_PITCH ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1333,7 +1422,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_05 ;
+        pg:group dexed_lv2:OP3_SCALING ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1344,7 +1434,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_05 ;
+        pg:group dexed_lv2:OP3_SCALING ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1355,7 +1446,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_05 ;
+        pg:group dexed_lv2:OP3_SCALING ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1383,7 +1475,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "+LIN" ;
             rdfs:comment "+LIN" ;
         ];
-        pg:group dexed_lv2:OP3_05 ;
+        pg:group dexed_lv2:OP3_CURVES ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1411,7 +1504,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "+LIN" ;
             rdfs:comment "+LIN" ;
         ];
-        pg:group dexed_lv2:OP3_05 ;
+        pg:group dexed_lv2:OP3_CURVES ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1422,7 +1516,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_05 ;
+        pg:group dexed_lv2:OP3_CURVES ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1433,7 +1528,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 3 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_04 ;
+        pg:group dexed_lv2:OP3_LEVEL ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1444,7 +1540,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP3_04 ;
+        pg:group dexed_lv2:OP3_LEVEL ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1455,7 +1552,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_03 ;
+        pg:group dexed_lv2:OP4_EG_RATE ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1466,7 +1564,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_03 ;
+        pg:group dexed_lv2:OP4_EG_RATE ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1477,7 +1576,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_03 ;
+        pg:group dexed_lv2:OP4_EG_RATE ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1488,7 +1588,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_03 ;
+        pg:group dexed_lv2:OP4_EG_RATE ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1499,7 +1600,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_02 ;
+        pg:group dexed_lv2:OP4_EG_LEVEL ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1510,7 +1612,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_02 ;
+        pg:group dexed_lv2:OP4_EG_LEVEL ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1521,7 +1624,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_02 ;
+        pg:group dexed_lv2:OP4_EG_LEVEL ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1532,7 +1636,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_02 ;
+        pg:group dexed_lv2:OP4_EG_LEVEL ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1543,7 +1648,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_04 ;
+        pg:group dexed_lv2:OP4_LEVEL ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1563,7 +1669,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "Fixed" ;
             rdfs:comment "Fixed" ;
         ];
-        pg:group dexed_lv2:OP4_01 ;
+        pg:group dexed_lv2:OP4_PITCH ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1574,7 +1681,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 31 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_01 ;
+        pg:group dexed_lv2:OP4_PITCH ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1585,7 +1693,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_01 ;
+        pg:group dexed_lv2:OP4_PITCH ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1596,7 +1705,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum -7 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_01 ;
+        pg:group dexed_lv2:OP4_PITCH ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1607,7 +1717,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_05 ;
+        pg:group dexed_lv2:OP4_SCALING ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1618,7 +1729,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_05 ;
+        pg:group dexed_lv2:OP4_SCALING ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1629,7 +1741,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_05 ;
+        pg:group dexed_lv2:OP4_SCALING ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1657,7 +1770,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "+LIN" ;
             rdfs:comment "+LIN" ;
         ];
-        pg:group dexed_lv2:OP4_05 ;
+        pg:group dexed_lv2:OP4_CURVES ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1685,7 +1799,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "+LIN" ;
             rdfs:comment "+LIN" ;
         ];
-        pg:group dexed_lv2:OP4_05 ;
+        pg:group dexed_lv2:OP4_CURVES ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1696,7 +1811,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_05 ;
+        pg:group dexed_lv2:OP4_CURVES ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1707,7 +1823,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 3 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_04 ;
+        pg:group dexed_lv2:OP4_LEVEL ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1718,7 +1835,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP4_04 ;
+        pg:group dexed_lv2:OP4_LEVEL ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1729,7 +1847,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_03 ;
+        pg:group dexed_lv2:OP5_EG_RATE ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1740,7 +1859,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_03 ;
+        pg:group dexed_lv2:OP5_EG_RATE ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1751,7 +1871,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_03 ;
+        pg:group dexed_lv2:OP5_EG_RATE ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1762,7 +1883,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_03 ;
+        pg:group dexed_lv2:OP5_EG_RATE ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1773,7 +1895,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_02 ;
+        pg:group dexed_lv2:OP5_EG_LEVEL ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1784,7 +1907,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_02 ;
+        pg:group dexed_lv2:OP5_EG_LEVEL ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1795,7 +1919,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_02 ;
+        pg:group dexed_lv2:OP5_EG_LEVEL ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1806,7 +1931,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_02 ;
+        pg:group dexed_lv2:OP5_EG_LEVEL ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1817,7 +1943,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_04 ;
+        pg:group dexed_lv2:OP5_LEVEL ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1837,7 +1964,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "Fixed" ;
             rdfs:comment "Fixed" ;
         ];
-        pg:group dexed_lv2:OP5_01 ;
+        pg:group dexed_lv2:OP5_PITCH ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1848,7 +1976,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 31 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_01 ;
+        pg:group dexed_lv2:OP5_PITCH ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1859,7 +1988,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_01 ;
+        pg:group dexed_lv2:OP5_PITCH ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1870,7 +2000,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum -7 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_01 ;
+        pg:group dexed_lv2:OP5_PITCH ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1881,7 +2012,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_05 ;
+        pg:group dexed_lv2:OP5_SCALING ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1892,7 +2024,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_05 ;
+        pg:group dexed_lv2:OP5_SCALING ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1903,7 +2036,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_05 ;
+        pg:group dexed_lv2:OP5_SCALING ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1931,7 +2065,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "+LIN" ;
             rdfs:comment "+LIN" ;
         ];
-        pg:group dexed_lv2:OP5_05 ;
+        pg:group dexed_lv2:OP5_CURVES ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1959,7 +2094,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "+LIN" ;
             rdfs:comment "+LIN" ;
         ];
-        pg:group dexed_lv2:OP5_05 ;
+        pg:group dexed_lv2:OP5_CURVES ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1970,7 +2106,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_05 ;
+        pg:group dexed_lv2:OP5_CURVES ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1981,7 +2118,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 3 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_04 ;
+        pg:group dexed_lv2:OP5_LEVEL ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -1992,7 +2130,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP5_04 ;
+        pg:group dexed_lv2:OP5_LEVEL ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2003,7 +2142,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_03 ;
+        pg:group dexed_lv2:OP6_EG_RATE ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2014,7 +2154,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_03 ;
+        pg:group dexed_lv2:OP6_EG_RATE ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2025,7 +2166,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_03 ;
+        pg:group dexed_lv2:OP6_EG_RATE ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2036,7 +2178,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_03 ;
+        pg:group dexed_lv2:OP6_EG_RATE ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2047,7 +2190,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_02 ;
+        pg:group dexed_lv2:OP6_EG_LEVEL ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2058,7 +2202,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_02 ;
+        pg:group dexed_lv2:OP6_EG_LEVEL ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2069,7 +2214,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_02 ;
+        pg:group dexed_lv2:OP6_EG_LEVEL ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2080,7 +2226,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_02 ;
+        pg:group dexed_lv2:OP6_EG_LEVEL ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2091,7 +2238,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_04 ;
+        pg:group dexed_lv2:OP6_LEVEL ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2111,7 +2259,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "Fixed" ;
             rdfs:comment "Fixed" ;
         ];
-        pg:group dexed_lv2:OP6_01 ;
+        pg:group dexed_lv2:OP6_PITCH ;
+        lv2:displayPriority 4 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2122,7 +2271,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 31 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_01 ;
+        pg:group dexed_lv2:OP6_PITCH ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2133,7 +2283,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_01 ;
+        pg:group dexed_lv2:OP6_PITCH ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2144,7 +2295,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum -7  ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_01 ;
+        pg:group dexed_lv2:OP6_PITCH ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2155,7 +2307,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_05 ;
+        pg:group dexed_lv2:OP6_SCALING ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2166,7 +2319,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_05 ;
+        pg:group dexed_lv2:OP6_SCALING ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2177,7 +2331,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 99 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_05 ;
+        pg:group dexed_lv2:OP6_SCALING ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2205,7 +2360,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "+LIN" ;
             rdfs:comment "+LIN" ;
         ];
-        pg:group dexed_lv2:OP6_05 ;
+        pg:group dexed_lv2:OP6_CURVES ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2233,7 +2389,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "+LIN" ;
             rdfs:comment "+LIN" ;
         ];
-        pg:group dexed_lv2:OP6_05 ;
+        pg:group dexed_lv2:OP6_CURVES ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2244,7 +2401,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_05 ;
+        pg:group dexed_lv2:OP6_CURVES ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2255,7 +2413,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 3 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_04 ;
+        pg:group dexed_lv2:OP6_LEVEL ;
+        lv2:displayPriority 3 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2266,7 +2425,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
         lv2:minimum 0 ;
         lv2:maximum 7 ;
         lv2:portProperty lv2:integer ;
-        pg:group dexed_lv2:OP6_04 ;
+        pg:group dexed_lv2:OP6_LEVEL ;
+        lv2:displayPriority 2 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2286,7 +2446,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "On" ;
             rdfs:comment "On" ;
         ];
-        pg:group dexed_lv2:OP1_04 ;
+        pg:group dexed_lv2:OP1_LEVEL ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2306,7 +2467,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "On" ;
             rdfs:comment "On" ;
         ];
-        pg:group dexed_lv2:OP2_04 ;
+        pg:group dexed_lv2:OP2_LEVEL ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2326,7 +2488,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "On" ;
             rdfs:comment "On" ;
         ];
-        pg:group dexed_lv2:OP3_04 ;
+        pg:group dexed_lv2:OP3_LEVEL ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2346,7 +2509,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "On" ;
             rdfs:comment "On" ;
         ];
-        pg:group dexed_lv2:OP4_04 ;
+        pg:group dexed_lv2:OP4_LEVEL ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2366,7 +2530,8 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "On" ;
             rdfs:comment "On" ;
         ];
-        pg:group dexed_lv2:OP5_04 ;
+        pg:group dexed_lv2:OP5_LEVEL ;
+        lv2:displayPriority 1 ;
     ] ,
     [
         a lv2:InputPort, lv2:ControlPort ;
@@ -2386,183 +2551,285 @@ The original engine comes from MSFA (music synthesizer for android) which is bas
             rdfs:label "On" ;
             rdfs:comment "On" ;
         ];
-        pg:group dexed_lv2:OP6_04 ;
+        pg:group dexed_lv2:OP6_LEVEL ;
+        lv2:displayPriority 1 ;
     ] ;
 
     doap:name "Dexed" ;
     doap:maintainer [ foaf:name "dcoredump" ] .
 
-dexed_lv2:GENERAL
+dexed_lv2:MAIN
     a pg:InputGroup;
-    lv2:name "General" ;
-    lv2:symbol "GENERAL" .
+    lv2:name "Main" ;
+    lv2:symbol "MAIN" ;
+    lv2:displayPriority 1000 .
 
-dexed_lv2:CONTROL
+dexed_lv2:FILTER
     a pg:InputGroup;
-    lv2:name "Control" ;
-    lv2:symbol "CONTROL" .
+    lv2:name "Filter & Engine" ;
+    lv2:symbol "FILTER" ;
+    lv2:displayPriority 999 .
+
+dexed_lv2:ALGORITHM
+    a pg:InputGroup;
+    lv2:name "Algorithm" ;
+    lv2:symbol "ALGORITHM" ;
+    lv2:displayPriority 998 .
 
 dexed_lv2:LFO
     a pg:InputGroup;
     lv2:name "LFO" ;
-    lv2:symbol "LFO" .
+    lv2:symbol "LFO" ;
+    lv2:displayPriority 997 .
 
-dexed_lv2:PITCH_EG_RATE
+dexed_lv2:LFO_WAVE
     a pg:InputGroup;
-    lv2:name "Pitch EG Rate" ;
-    lv2:symbol "PITCH_EG_RATE" .
+    lv2:name "LFO Wave" ;
+    lv2:symbol "LFO_WAVE" ;
+    lv2:displayPriority 996 .
 
 dexed_lv2:PITCH_EG_LEVEL
     a pg:InputGroup;
     lv2:name "Pitch EG Level" ;
-    lv2:symbol "PITCH_EG_LEVEL" .
+    lv2:symbol "PITCH_EG_LEVEL" ;
+    lv2:displayPriority 995 .
 
-dexed_lv2:OP1_01
+dexed_lv2:PITCH_EG_RATE
+    a pg:InputGroup;
+    lv2:name "Pitch EG Rate" ;
+    lv2:symbol "PITCH_EG_RATE" ;
+    lv2:displayPriority 994 .
+
+dexed_lv2:CTRL_WHEEL
+    a pg:InputGroup;
+    lv2:name "Pitch Bend & Mod Wheel" ;
+    lv2:symbol "CTRL_WHEEL" ;
+    lv2:displayPriority 993 .
+
+dexed_lv2:CTRL_FOOT
+    a pg:InputGroup;
+    lv2:name "Foot & Breath" ;
+    lv2:symbol "CTRL_FOOT" ;
+    lv2:displayPriority 992 .
+
+dexed_lv2:CTRL_AFTERTOUCH
+    a pg:InputGroup;
+    lv2:name "Aftertouch" ;
+    lv2:symbol "CTRL_AFTERTOUCH" ;
+    lv2:displayPriority 991 .
+
+dexed_lv2:OP1_PITCH
     a pg:InputGroup;
     lv2:name "OP1 Pitch" ;
-    lv2:symbol "OP1_01" .
+    lv2:symbol "OP1_PITCH" ;
+    lv2:displayPriority 990 .
 
-dexed_lv2:OP1_02
+dexed_lv2:OP1_LEVEL
+    a pg:InputGroup;
+    lv2:name "OP1 Level & Sens" ;
+    lv2:symbol "OP1_LEVEL" ;
+    lv2:displayPriority 989 .
+
+dexed_lv2:OP1_EG_LEVEL
     a pg:InputGroup;
     lv2:name "OP1 EG Level" ;
-    lv2:symbol "OP1_02" .
+    lv2:symbol "OP1_EG_LEVEL" ;
+    lv2:displayPriority 988 .
 
-dexed_lv2:OP1_03
+dexed_lv2:OP1_EG_RATE
     a pg:InputGroup;
     lv2:name "OP1 EG Rate" ;
-    lv2:symbol "OP1_03" .
+    lv2:symbol "OP1_EG_RATE" ;
+    lv2:displayPriority 987 .
 
-dexed_lv2:OP1_04
+dexed_lv2:OP1_SCALING
     a pg:InputGroup;
-    lv2:name "OP1 Dynamics" ;
-    lv2:symbol "OP1_04" .
+    lv2:name "OP1 Level Scaling" ;
+    lv2:symbol "OP1_SCALING" ;
+    lv2:displayPriority 986 .
 
-dexed_lv2:OP1_05
+dexed_lv2:OP1_CURVES
     a pg:InputGroup;
-    lv2:name "OP1 KBL Scaling" ;
-    lv2:symbol "OP1_05" .
+    lv2:name "OP1 Key Curves" ;
+    lv2:symbol "OP1_CURVES" ;
+    lv2:displayPriority 985 .
 
-dexed_lv2:OP2_01
+dexed_lv2:OP2_PITCH
     a pg:InputGroup;
     lv2:name "OP2 Pitch" ;
-    lv2:symbol "OP2_01" .
+    lv2:symbol "OP2_PITCH" ;
+    lv2:displayPriority 984 .
 
-dexed_lv2:OP2_02
+dexed_lv2:OP2_LEVEL
+    a pg:InputGroup;
+    lv2:name "OP2 Level & Sens" ;
+    lv2:symbol "OP2_LEVEL" ;
+    lv2:displayPriority 983 .
+
+dexed_lv2:OP2_EG_LEVEL
     a pg:InputGroup;
     lv2:name "OP2 EG Level" ;
-    lv2:symbol "OP2_02" .
+    lv2:symbol "OP2_EG_LEVEL" ;
+    lv2:displayPriority 982 .
 
-dexed_lv2:OP2_03
+dexed_lv2:OP2_EG_RATE
     a pg:InputGroup;
     lv2:name "OP2 EG Rate" ;
-    lv2:symbol "OP2_03" .
+    lv2:symbol "OP2_EG_RATE" ;
+    lv2:displayPriority 981 .
 
-dexed_lv2:OP2_04
+dexed_lv2:OP2_SCALING
     a pg:InputGroup;
-    lv2:name "OP2 Dynamics" ;
-    lv2:symbol "OP2_04" .
+    lv2:name "OP2 Level Scaling" ;
+    lv2:symbol "OP2_SCALING" ;
+    lv2:displayPriority 980 .
 
-dexed_lv2:OP2_05
+dexed_lv2:OP2_CURVES
     a pg:InputGroup;
-    lv2:name "OP2 KBL Scaling" ;
-    lv2:symbol "OP2_05" .
+    lv2:name "OP2 Key Curves" ;
+    lv2:symbol "OP2_CURVES" ;
+    lv2:displayPriority 979 .
 
-dexed_lv2:OP3_01
+dexed_lv2:OP3_PITCH
     a pg:InputGroup;
     lv2:name "OP3 Pitch" ;
-    lv2:symbol "OP3_01" .
+    lv2:symbol "OP3_PITCH" ;
+    lv2:displayPriority 978 .
 
-dexed_lv2:OP3_02
+dexed_lv2:OP3_LEVEL
+    a pg:InputGroup;
+    lv2:name "OP3 Level & Sens" ;
+    lv2:symbol "OP3_LEVEL" ;
+    lv2:displayPriority 977 .
+
+dexed_lv2:OP3_EG_LEVEL
     a pg:InputGroup;
     lv2:name "OP3 EG Level" ;
-    lv2:symbol "OP3_02" .
+    lv2:symbol "OP3_EG_LEVEL" ;
+    lv2:displayPriority 976 .
 
-dexed_lv2:OP3_03
+dexed_lv2:OP3_EG_RATE
     a pg:InputGroup;
     lv2:name "OP3 EG Rate" ;
-    lv2:symbol "OP3_03" .
+    lv2:symbol "OP3_EG_RATE" ;
+    lv2:displayPriority 975 .
 
-dexed_lv2:OP3_04
+dexed_lv2:OP3_SCALING
     a pg:InputGroup;
-    lv2:name "OP3 Dynamics" ;
-    lv2:symbol "OP3_04" .
+    lv2:name "OP3 Level Scaling" ;
+    lv2:symbol "OP3_SCALING" ;
+    lv2:displayPriority 974 .
 
-dexed_lv2:OP3_05
+dexed_lv2:OP3_CURVES
     a pg:InputGroup;
-    lv2:name "OP3 KBL Scaling" ;
-    lv2:symbol "OP3_05" .
+    lv2:name "OP3 Key Curves" ;
+    lv2:symbol "OP3_CURVES" ;
+    lv2:displayPriority 973 .
 
-dexed_lv2:OP4_01
+dexed_lv2:OP4_PITCH
     a pg:InputGroup;
     lv2:name "OP4 Pitch" ;
-    lv2:symbol "OP4_01" .
+    lv2:symbol "OP4_PITCH" ;
+    lv2:displayPriority 972 .
 
-dexed_lv2:OP4_02
+dexed_lv2:OP4_LEVEL
+    a pg:InputGroup;
+    lv2:name "OP4 Level & Sens" ;
+    lv2:symbol "OP4_LEVEL" ;
+    lv2:displayPriority 971 .
+
+dexed_lv2:OP4_EG_LEVEL
     a pg:InputGroup;
     lv2:name "OP4 EG Level" ;
-    lv2:symbol "OP4_02" .
+    lv2:symbol "OP4_EG_LEVEL" ;
+    lv2:displayPriority 970 .
 
-dexed_lv2:OP4_03
+dexed_lv2:OP4_EG_RATE
     a pg:InputGroup;
     lv2:name "OP4 EG Rate" ;
-    lv2:symbol "OP4_03" .
+    lv2:symbol "OP4_EG_RATE" ;
+    lv2:displayPriority 969 .
 
-dexed_lv2:OP4_04
+dexed_lv2:OP4_SCALING
     a pg:InputGroup;
-    lv2:name "OP4 Dynamics" ;
-    lv2:symbol "OP4_04" .
+    lv2:name "OP4 Level Scaling" ;
+    lv2:symbol "OP4_SCALING" ;
+    lv2:displayPriority 968 .
 
-dexed_lv2:OP4_05
+dexed_lv2:OP4_CURVES
     a pg:InputGroup;
-    lv2:name "OP4 KBL Scaling" ;
-    lv2:symbol "OP4_05" .
+    lv2:name "OP4 Key Curves" ;
+    lv2:symbol "OP4_CURVES" ;
+    lv2:displayPriority 967 .
 
-dexed_lv2:OP5_01
+dexed_lv2:OP5_PITCH
     a pg:InputGroup;
     lv2:name "OP5 Pitch" ;
-    lv2:symbol "OP5_01" .
+    lv2:symbol "OP5_PITCH" ;
+    lv2:displayPriority 966 .
 
-dexed_lv2:OP5_02
+dexed_lv2:OP5_LEVEL
+    a pg:InputGroup;
+    lv2:name "OP5 Level & Sens" ;
+    lv2:symbol "OP5_LEVEL" ;
+    lv2:displayPriority 965 .
+
+dexed_lv2:OP5_EG_LEVEL
     a pg:InputGroup;
     lv2:name "OP5 EG Level" ;
-    lv2:symbol "OP5_02" .
+    lv2:symbol "OP5_EG_LEVEL" ;
+    lv2:displayPriority 964 .
 
-dexed_lv2:OP5_03
+dexed_lv2:OP5_EG_RATE
     a pg:InputGroup;
     lv2:name "OP5 EG Rate" ;
-    lv2:symbol "OP5_03" .
+    lv2:symbol "OP5_EG_RATE" ;
+    lv2:displayPriority 963 .
 
-dexed_lv2:OP5_04
+dexed_lv2:OP5_SCALING
     a pg:InputGroup;
-    lv2:name "OP5 Dynamics" ;
-    lv2:symbol "OP5_04" .
+    lv2:name "OP5 Level Scaling" ;
+    lv2:symbol "OP5_SCALING" ;
+    lv2:displayPriority 962 .
 
-dexed_lv2:OP5_05
+dexed_lv2:OP5_CURVES
     a pg:InputGroup;
-    lv2:name "OP5 KBL Scaling" ;
-    lv2:symbol "OP5_05" .
+    lv2:name "OP5 Key Curves" ;
+    lv2:symbol "OP5_CURVES" ;
+    lv2:displayPriority 961 .
 
-dexed_lv2:OP6_01
+dexed_lv2:OP6_PITCH
     a pg:InputGroup;
     lv2:name "OP6 Pitch" ;
-    lv2:symbol "OP6_01" .
+    lv2:symbol "OP6_PITCH" ;
+    lv2:displayPriority 960 .
 
-dexed_lv2:OP6_02
+dexed_lv2:OP6_LEVEL
+    a pg:InputGroup;
+    lv2:name "OP6 Level & Sens" ;
+    lv2:symbol "OP6_LEVEL" ;
+    lv2:displayPriority 959 .
+
+dexed_lv2:OP6_EG_LEVEL
     a pg:InputGroup;
     lv2:name "OP6 EG Level" ;
-    lv2:symbol "OP6_02" .
+    lv2:symbol "OP6_EG_LEVEL" ;
+    lv2:displayPriority 958 .
 
-dexed_lv2:OP6_03
+dexed_lv2:OP6_EG_RATE
     a pg:InputGroup;
     lv2:name "OP6 EG Rate" ;
-    lv2:symbol "OP6_03" .
+    lv2:symbol "OP6_EG_RATE" ;
+    lv2:displayPriority 957 .
 
-dexed_lv2:OP6_04
+dexed_lv2:OP6_SCALING
     a pg:InputGroup;
-    lv2:name "OP6 Dynamics" ;
-    lv2:symbol "OP6_04" .
+    lv2:name "OP6 Level Scaling" ;
+    lv2:symbol "OP6_SCALING" ;
+    lv2:displayPriority 956 .
 
-dexed_lv2:OP6_05
+dexed_lv2:OP6_CURVES
     a pg:InputGroup;
-    lv2:name "OP6 KBL Scaling" ;
-    lv2:symbol "OP6_05" .
+    lv2:name "OP6 Key Curves" ;
+    lv2:symbol "OP6_CURVES" ;
+    lv2:displayPriority 955 .
